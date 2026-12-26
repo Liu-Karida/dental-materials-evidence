@@ -46,7 +46,7 @@ Run `python -B verify_all.py` from the extracted archive with Python 3.12 or lat
 
 ### Section 2.1
 
-OpenAI ChatGPT and Codex (including GPT-6) assisted with preliminary record screening, bibliographic linkage, identification of contextual sources (S2), supplementary search construction and screening checks (S3, S7), exclusion-analysis scripts, and Python/TikZ plotting code. The author independently screened the primary full-text corpus, verified titles, abstracts, and selected full texts from supplementary searches, and retained sole responsibility for all study selection, clinical sensitivity analyses, and scientific interpretations. Incomplete model and prompt logs limit full computational reproducibility of the AI-assisted screening steps (S1).
+OpenAI ChatGPT and Codex (including GPT-6) assisted with preliminary record screening, bibliographic linkage, identification of contextual sources (S2), supplementary search construction and screening checks (S3, S7), exclusion-analysis scripts, and Python/TikZ plotting code. The author independently screened the primary full-text corpus and verified titles, abstracts, and selected full texts from supplementary searches. All authors take joint responsibility for study selection, clinical sensitivity analyses, and scientific interpretations. Incomplete model and prompt logs limit full computational reproducibility of the AI-assisted screening steps (S1).
 
 ### Clinical risk-of-bias assessment (Section 2.2)
 
