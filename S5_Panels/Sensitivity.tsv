@@ -1,0 +1,17 @@
+﻿Figure	Key	Source	Scenario	Value	Unit	Boundary
+3	vandijken2013	Results and Table 3	Both failed in 0 pairs	14	discordant pairs	59 pairs. Joint counts unknown. Multiple pairs per person possible.
+3	vandijken2013	Results and Table 3	Both failed in 1 pairs	12	discordant pairs	59 pairs. Joint counts unknown. Multiple pairs per person possible.
+3	vandijken2013	Results and Table 3	Both failed in 2 pairs	10	discordant pairs	59 pairs. Joint counts unknown. Multiple pairs per person possible.
+3	vandijken2013	Results and Table 3	Both failed in 3 pairs	8	discordant pairs	59 pairs. Joint counts unknown. Multiple pairs per person possible.
+3	vandijken2013	Results and Table 3	Both failed in 4 pairs	6	discordant pairs	59 pairs. Joint counts unknown. Multiple pairs per person possible.
+3	vandijken2013	Results and Table 3	Both failed in 5 pairs	4	discordant pairs	59 pairs. Joint counts unknown. Multiple pairs per person possible.
+3	vandijken2013	Results and Table 3	Both failed in 6 pairs	2	discordant pairs	59 pairs. Joint counts unknown. Multiple pairs per person possible.
+7	paszynska2023	Sections 3.1 and 3.4, Table 5	Add 0/2 fluoride and 3/3 HAP successes	-4.12	pp, fluoride minus HAP	97 per arm. Only the five excluded from reported ITT vary. Not a CI or non-inferiority test.
+7	paszynska2023	Sections 3.1 and 3.4, Table 5	Add 2/2 fluoride and 0/3 HAP successes	+1.03	pp, fluoride minus HAP	97 per arm. Only the five excluded from reported ITT vary. Not a CI or non-inferiority test.
+7	quritum2024	Fig. 2 (p. 6), Tables 2 and 3 (p. 7)	surface threshold for SDF to reach or exceed NSF	146	additional SDF successes	12 months. NSF fixed. Surface threshold crosses zero. Child threshold ties.
+7	quritum2024	Fig. 2 (p. 6), Tables 2 and 3 (p. 7)	surface SDF successes increased by 0	+15.01	pp, NSF minus SDF	Published counts
+7	quritum2024	Fig. 2 (p. 6), Tables 2 and 3 (p. 7)	surface SDF successes increased by 63	+8.53	pp, NSF minus SDF	Only the month 12 losses reclassified
+7	quritum2024	Fig. 2 (p. 6), Tables 2 and 3 (p. 7)	surface SDF successes increased by 191	-4.64	pp, NSF minus SDF	Upper envelope if losses at both visits were disjoint and persisted. Hypothetical.
+7	quritum2024	Fig. 2 (p. 6), Tables 2 and 3 (p. 7)	child threshold for SDF to reach or exceed NSF	41	additional SDF successes	12 months. NSF fixed. Surface threshold crosses zero. Child threshold ties.
+7	quritum2024	Fig. 2 (p. 6), Tables 2 and 3 (p. 7)	child SDF successes increased by 0	+22.78	pp, NSF minus SDF	Published counts
+7	quritum2024	Fig. 2 (p. 6), Tables 2 and 3 (p. 7)	child SDF successes increased by 30	+6.11	pp, NSF minus SDF	Upper envelope if losses at both visits were disjoint and persisted. Hypothetical.

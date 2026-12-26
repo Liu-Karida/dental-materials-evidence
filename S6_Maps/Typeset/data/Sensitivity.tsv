@@ -1,0 +1,35 @@
+Condition	Reports	Contrasts	Opposite_strength_signs	Scope
+All matched reports	13	42	34, 35, 36, 37, 39	Laboratory means only
+Omit 28	12	40	34, 35, 36, 37, 39	Laboratory means only
+Omit 29	12	40	34, 35, 36, 37, 39	Laboratory means only
+Omit 30	12	40	34, 35, 36, 37, 39	Laboratory means only
+Omit 31	12	40	34, 35, 36, 37, 39	Laboratory means only
+Omit 32	12	40	34, 35, 36, 37, 39	Laboratory means only
+Omit 34	12	36	35, 36, 37, 39	Laboratory means only
+Omit 35	12	38	34, 36, 37, 39	Laboratory means only
+Omit 36	12	38	34, 35, 37, 39	Laboratory means only
+Omit 37	12	40	34, 35, 36, 39	Laboratory means only
+Omit 38	12	40	34, 35, 36, 37, 39	Laboratory means only
+Omit 39	12	30	34, 35, 36, 37	Laboratory means only
+Omit 40	12	41	34, 35, 36, 37, 39	Laboratory means only
+Omit 41	12	41	34, 35, 36, 37, 39	Laboratory means only
+Omit both printed silica reports with overlapping authors	11	38	34, 35, 36, 37, 39	Laboratory means only
+Omit uncertain readings and specimen allocations	11	28	34, 35, 36, 37	Laboratory means only
+Omit original 16 illustrations	13	42	34, 35, 36, 37, 39	Laboratory means only
+Only initial S3 series	5	10	None observed	Laboratory means only
+Only new reports	8	32	34, 35, 36, 37, 39	Laboratory means only
+Omit three readings with uncertain specimen count	12	40	34, 35, 36, 37, 39	Laboratory means only
+Omit comparison with two pretest losses	13	41	34, 35, 36, 37, 39	Laboratory means only
+Omit S-PRG liner [35]	12	38	34, 36, 37, 39	Laboratory means only
+Equal achieved additive fraction reported	1	2	34	Laboratory means only
+Additionally require equal achieved co-filler and matrix fractions	0	0	None observed	No comparison retained
+Omit both S-PRG reports	11	37	34, 36, 37, 39	Laboratory means only
+Only Biaxial flexural strength	1	1	None observed	Laboratory means only
+Only Compressive strength	2	8	39	Laboratory means only
+Only Dentin wear under erosion	1	1	None observed	Laboratory means only
+Only Dentin wear under erosion and abrasion	1	1	None observed	Laboratory means only
+Only Diametral tensile strength	3	10	34, 39	Laboratory means only
+Only Flexural strength	4	8	34	Laboratory means only
+Only Maximum compressive stress	1	1	None observed	Laboratory means only
+Only Maximum flexural stress	1	1	None observed	Laboratory means only
+Only Shear bond strength	4	11	35, 36, 37	Laboratory means only

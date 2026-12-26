@@ -1,0 +1,13 @@
+Journal	Key	Group	Outcome	Judgment	Keep_outcome	Keep_report	Keep_group	Attribution	Limit
+80	paszynska2023	paszynska2023	No increase in DMFS, reported ITT	Some concerns	1	0	0	Product, particle size unresolved	Concordance with PP limits gross reversal but cannot establish equivalent protection.
+80	paszynska2023	paszynska2023	No increase in DMFS, PP	High	0	0	0	Product, particle size unresolved	Primary trial analysis. Adherence selection limits inference about assignment. The 20 pp margin is a clinical choice. Particle distribution unverified.
+4	amaechi2021lotion	amaechi2021lotion	Enamel mineral recovery	Some concerns	1	1	1	Adjunct formulation	Unbalanced baseline mineral loss. CI widths do not reconcile with simple n = 30 intervals. No paired precision inferred.
+5	quritum2024	Silver trial NCT05255913	Lesion arrest	High	0	0	0	Regimen	Clinically important regimen contrast. Model accounts for nesting but cannot remove ascertainment bias or isolate particle size.
+5	quritum2024	Silver trial NCT05255913	All lesions arrested	High	0	0	0	Regimen	Baseline burden changes the chance all lesions arrest. Shares children with the lesion result.
+92	qol	Silver trial NCT05255913	Caregiver impact score	High	0	0	0	Regimen	Family impact and appearance matter. No independent replication of arrest.
+74	vandijken2013	vandijken2013	Class II failure	Some concerns	1	1	1	Product	Clinical failure. Repair thresholds and recurrent decay matter. Product comparison only.
+109	cosgarea2022doxy	cosgarea2022doxy	PPD and CAL	Some concerns	1	1	1	Conventional benchmark	Clinical benchmark only. Do not interpret as nanoparticle efficacy or individual change.
+6	perezpacheco2021	perezpacheco2021	Attachment and pocket depth	Some concerns	1	1	1	Cargo against empty carrier	Tests adding curcumin to a particle vehicle. No same-dose free drug arm.
+8	ko2024	Coating trial [8, 113]	Retained implant ISQ	High	0	0	0	Surface treatment	High for extrapolation to assignment. The observed means describe retained implants only. Coating changes chemistry and structure.
+113	ahn2026	Coating trial [8, 113]	Implant success	Some concerns	1	1	0	Surface treatment	Two events, clustering and short follow-up limit precision. No independent cohort.
+9	makary2023	makary2023	Histological contact	Some concerns	1	1	1	Surface treatment	Distinct implants at each time. Only three machined specimens per time. Chemistry and surface geometry both vary.

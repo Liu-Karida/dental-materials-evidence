@@ -1,0 +1,25 @@
+source	nominal_nm	surface	medium	PdI	zeta_mV
+Teubl et al. [13] Table 1	200	Amine	Water	0.176	53
+Teubl et al. [13] Table 1	200	Amine	SAGF	0.339	4
+Teubl et al. [13] Table 1	200	Amine	Saliva	0.246	-18
+Teubl et al. [13] Table 1	200	Amine	NaCl	0.142	19
+Teubl et al. [13] Table 1	200	COOH	Water	0.103	-52
+Teubl et al. [13] Table 1	200	COOH	SAGF	0.196	-62
+Teubl et al. [13] Table 1	200	COOH	Saliva	0.185	-22
+Teubl et al. [13] Table 1	200	COOH	NaCl	0.314	-42
+Teubl et al. [13] Table 1	200	Plain	Water	0.105	-47
+Teubl et al. [13] Table 1	200	Plain	SAGF	0.143	-47
+Teubl et al. [13] Table 1	200	Plain	Saliva	0.116	-22
+Teubl et al. [13] Table 1	200	Plain	NaCl	0.194	-44
+Teubl et al. [13] Table 1	20	Amine	Water	0.265	-36
+Teubl et al. [13] Table 1	20	Amine	SAGF	0.207	-23
+Teubl et al. [13] Table 1	20	Amine	Saliva	0.410	-19
+Teubl et al. [13] Table 1	20	Amine	NaCl	0.206	-21
+Teubl et al. [13] Table 1	20	COOH	Water	0.260	-56
+Teubl et al. [13] Table 1	20	COOH	SAGF	0.232	-32
+Teubl et al. [13] Table 1	20	COOH	Saliva	0.309	-17
+Teubl et al. [13] Table 1	20	COOH	NaCl	0.273	-39
+Teubl et al. [13] Table 1	20	Plain	Water	0.139	-42
+Teubl et al. [13] Table 1	20	Plain	SAGF	0.144	-46
+Teubl et al. [13] Table 1	20	Plain	Saliva	0.319	-19
+Teubl et al. [13] Table 1	20	Plain	NaCl	0.177	-32

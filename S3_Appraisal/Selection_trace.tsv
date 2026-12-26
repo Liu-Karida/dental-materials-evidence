@@ -1,0 +1,37 @@
+Journal	Key	Candidate	Map	Local_work	Europe_PMC_PMID	PubMed_rank	Followup	Full_text_rank	Decision	Appraisals	Role_or_limit	Source
+12	vanlanduyt2014	1		24		7119	Cited			0	Exposure context outside the mapped wet versus dry comparison.	https://doi.org/10.1016/j.actbio.2013.09.044
+13	teubl2018	2	Environment	200						0	Dispersion in water and saliva illustrates changes in apparent size.	https://doi.org/10.1007/s00784-017-2172-5
+90	vano2014	3		40	25019114	6927	Cited			0	Stimulus-specific pain falls outside the mineral and incidence endpoints.	https://doi.org/10.3290/j.qi.a32240
+5	quritum2024	4	Regimen	41						2	Regimens differ in formulation and dosing. The same lesions support two endpoints.	https://doi.org/10.1186/s12903-024-04406-3
+	sup41507897	5			41507897	919	Cited			0	Ordinal comparison outside the selected endpoints.	https://doi.org/10.1186/s12903-025-07535-5
+8	ko2024	6	Adjunct	168						1	Conditioning on integration limits the stability comparison.	https://doi.org/10.1186/s40729-024-00549-8
+21	rodriguez2019filler	7	Structure	250		5292	Cited			0	Isolate organization within silica at each mass loading. Glass changes composition.	https://doi.org/10.1016/j.msec.2019.03.090
+4	amaechi2021lotion	8	Adjunct	38		4064	Cited			1	Shared active toothpaste isolates the added lotion. Recovery depends on the unit of calculation.	https://doi.org/10.1016/j.jdent.2021.103863
+53	horev2015	9	Environment	269		6766	Cited			0	Same carrier at two pH levels illustrates predictions from a fitted model.	https://doi.org/10.1021/nn507170s
+	amaechi2021	10		60		4269	Cited			0	Desensitizer trial concerned pain rather than mineral recovery.	https://doi.org/10.1038/s41405-021-00080-7
+80	paszynska2023	11	Product	39						2	Product comparison illustrates the role of analysis population and margin.	https://doi.org/10.3389/fpubh.2023.1199728
+74	vandijken2013	12	Product	234						1	Paired products allow enumeration of feasible joint failure counts.	https://doi.org/10.1016/j.dental.2012.08.013
+77	demirci2018	13		126						0	Used to illustrate co-varying adhesives without plotting a second cavity class.	https://doi.org/10.2341/16-358-c
+	cervical2026	14			41724882					0	Different lesion type and endpoint.	https://doi.org/10.1007/s00784-026-06778-y
+109	cosgarea2022doxy	15	Adjunct							1	Conventional adjuncts illustrate attrition in supportive care. No particle-specific inference.	https://doi.org/10.3390/antibiotics11060738
+6	perezpacheco2021	16	Adjunct	146		4628	Cited			1	Empty carrier isolates added cargo, with no paired precision or free-drug control.	https://doi.org/10.1007/s00784-020-03652-3
+	cirano2024	17		78		1936	Cited			0	Different surface comparison from the linked implant example.	https://doi.org/10.1186/s12903-024-05188-4
+113	ahn2026	18	Adjunct							1	Companion report restores early failures to success counts in the placed cohort.	https://doi.org/10.5051/jpis.2600520026
+9	makary2023	19	Product	97	36678110	3305	Cited			1	Different surface systems and retrieval times preclude isolation of one feature.	https://doi.org/10.3390/nano13020357
+	canullo2026	20		77						0	Alternative implant endpoint outside the linked cohort.	https://doi.org/10.1007/s10006-026-01627-4
+	kamocki2015	21		216						0	Pulp scaffold compatibility endpoint.	https://doi.org/10.1111/iej.12414
+	kuang2016	22		227						0	Different tissue target in a cell-loaded scaffold.	https://doi.org/10.1016/j.actbio.2016.01.032
+	naig2025	23		218						0	Text and graph conflict. No verified numerical contrast.	https://doi.org/10.3390/polym17030256
+65	kleinvogel2023	24	Product	264		3029	Cited			0	Separates bulk wear from recovered debris. Instrument range remains unresolved.	https://doi.org/10.1016/j.dental.2023.06.006
+	camassa2021	25		4						0	Alternative aerosol study outside the selected spray comparison.	https://doi.org/10.1016/j.dental.2021.03.011
+73	pelclova2025	26		14		2244	Cited			0	Biomarker context. Independence from [72] unclear.	https://doi.org/10.1016/j.identj.2024.05.007
+72	simova2024	27		36		2296	Cited			0	Biomarker context. Independence from [73] unclear.	https://doi.org/10.1080/17435889.2024.2362611
+	berryman2020	28		105						0	No linked measurement of release and tissue dose.	https://doi.org/10.1016/j.sdentj.2019.09.008
+67	dionigi2025	29		104						0	Tissue localization without source dose, used for context.	https://doi.org/10.1038/s43856-025-00756-3
+	printed2025	30			41055506	1173	Targeted first pass			0	Different graft sources and histological endpoint. See corrected historical note.	https://doi.org/10.1002/cre2.70237
+	lee2016dual	31		215		6437	Cited			0	Drug and defect filling change together, outside the selected carrier contrasts.	https://doi.org/10.2147/ijn.s94270
+	sup40951743	32			40951743					0	Fibrin comparison with uncertain precision outside the selected adjuncts.	https://doi.org/10.4103/jisp.jisp_317_24
+	xu2023membrane	33		228	37443072	2997	Cited			0	Ranks only. No exact means reconstructed from bars.	https://doi.org/10.1186/s12951-023-01982-4
+71	cokic2020dust		Exposure control			5048	Passage screen	5048	ADD	0	Water spray tests an exposure control. The measured size range extends beyond the nanoscale.	https://doi.org/10.1007/s00784-019-03100-x
+92	qol		Regimen							1	Companion report relates the regimen to family experience in the same cohort.	https://doi.org/10.1016/j.jdent.2024.104878
+54	peng2022		Environment	254		3892	Cited			0	A different carrier illustrates physical response to pH without validating the release model.	https://doi.org/10.1080/10717544.2022.2037788

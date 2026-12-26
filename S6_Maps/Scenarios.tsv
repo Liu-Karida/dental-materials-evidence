@@ -1,0 +1,13 @@
+Reference	HAP_extra	Fluoride_extra	HAP_total_successes	Fluoride_total_successes	Denominator_each	Fluoride_minus_HAP_pp	Interpretation
+80	0	0	85	84	97	-1.03	Hypothetical classifications of five excluded participants. No imputation of final visits.
+80	0	1	85	85	97	0.00	Hypothetical classifications of five excluded participants. No imputation of final visits.
+80	0	2	85	86	97	1.03	Hypothetical classifications of five excluded participants. No imputation of final visits.
+80	1	0	86	84	97	-2.06	Hypothetical classifications of five excluded participants. No imputation of final visits.
+80	1	1	86	85	97	-1.03	Hypothetical classifications of five excluded participants. No imputation of final visits.
+80	1	2	86	86	97	0.00	Hypothetical classifications of five excluded participants. No imputation of final visits.
+80	2	0	87	84	97	-3.09	Hypothetical classifications of five excluded participants. No imputation of final visits.
+80	2	1	87	85	97	-2.06	Hypothetical classifications of five excluded participants. No imputation of final visits.
+80	2	2	87	86	97	-1.03	Hypothetical classifications of five excluded participants. No imputation of final visits.
+80	3	0	88	84	97	-4.12	Hypothetical classifications of five excluded participants. No imputation of final visits.
+80	3	1	88	85	97	-3.09	Hypothetical classifications of five excluded participants. No imputation of final visits.
+80	3	2	88	86	97	-2.06	Hypothetical classifications of five excluded participants. No imputation of final visits.
