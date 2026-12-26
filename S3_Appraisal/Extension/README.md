@@ -58,3 +58,9 @@ The new search targeted laboratory comparisons. It does not extend the clinical 
 * Unknown studies, inaccessible reports and alternative endpoint restrictions can still change the examples. These post hoc checks do not quantify publication bias or remove selection bias.
 
 Run `python -B S3_Appraisal/Extension/verify.py` from the archive root to regenerate the draw in memory, check identifiers, reconcile original contrasts and reproduce the sensitivity table. Use `--write` only on a working copy to regenerate Sensitivity.tsv. All checks use local files. Link availability, article interpretation and human decisions cannot be reproduced by the checks alone.
+
+### Reading the dated plan
+
+The frozen plan's Table 3 is the laboratory comparison table, now Table 2 in the manuscript. The plan preserves the hash of the earlier screening ledger. The distributed ledger uses the current reference and table numbers. The verification script checks its digest separately and checks the frozen plan and sampling frame against their original digests. The sampling frame and reported outcomes have not changed.
+
+Figure 5 omits the reline study [35] in one column (12 reports, 38 comparisons). The separate omission of both S-PRG studies [35, 41] in Sensitivity.tsv leaves 11 reports and 37 comparisons. In both cases, four reports show strength or stress differences in both directions.

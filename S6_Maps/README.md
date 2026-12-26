@@ -16,3 +16,5 @@
 See [build instructions](Typeset/README.txt). In a working copy, install the packages in requirements.txt and compile the TeX files before running `python S6_Maps/draw.py` from the root. Ring_paths.tsv preserves historical geometry.
 
 [Review methods and author statement](../README.md#review-methods-and-author-statement)
+
+For print files, use the separate command in [Typeset/README.txt](Typeset/README.txt). Figure 3c retains the same field positions in both editions. Color names in its caption refer to the online edition.

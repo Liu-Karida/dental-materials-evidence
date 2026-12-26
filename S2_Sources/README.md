@@ -44,3 +44,7 @@ The [source checks](../S3_Appraisal/Source_checks.tsv) link the additional refer
 The [new source checks](../S3_Appraisal/Extension/New_sources.tsv) give text versions, locations and SHA256 values. The JDSR review [3] provides context for Table 3. The experimental articles [34–37] were outside the 7,917 S1 records. The [analysis](../S3_Appraisal/Extension/README.md) records seven subsequent PDF checks, three additions [38–40] from S1 records without original text assessment and one further addition [41] outside S1. These searches do not add clinical risk judgments.
 
 The EFP guideline [110] provides context for Section 4.3 and Figure 8. The FDI policy [100] informs the interpretation of caries endpoints in Figure 2. Prevention levels describe clinical targets.
+
+### Timing of contextual evidence
+
+Elsherbeny et al. [107] was published on 20 December 2026, after the 8 December cutoff for S1 and S7. It is cited as a contextual review in Section 4.2 and Table 3, outside both search yields. These files do not establish how this contextual reference was first identified. Figure 5A of that review pools child-level results. The denominator issue discussed for [106] concerns this analysis. The review's primary synthesis used lesions or teeth.

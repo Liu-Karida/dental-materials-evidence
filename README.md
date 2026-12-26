@@ -50,7 +50,7 @@ OpenAI ChatGPT and Codex assisted with preliminary record screening, bibliograph
 
 ### Limitations as reported in Section 5
 
-The inferences drawn in this review are themselves bounded by explicit methodological limitations. Purposive selection of the 16 illustrative reports, first-page retrieval limits, AI-assisted preliminary screening, and incomplete reading-date or initial-source logs for three reports [92, 109, 113] constrain comprehensive coverage: requiring both archive and PubMed coverage retained seven examples and three clinical assessments, whereas either source alone retained 13 and nine without capturing either complete clinical pair.
+Purposive selection of the 16 illustrative reports, first-page retrieval limits, AI-assisted preliminary screening, and incomplete reading-date or initial-source logs for three reports [92, 109, 113] constrain comprehensive coverage: seven illustrative reports and three clinical assessments were common to the archive and PubMed results. Their union covered 13 reports and nine assessments but neither complete pair of linked clinical reports.
 
 ### Declaration of Generative AI and AI-assisted technologies in the writing process
 

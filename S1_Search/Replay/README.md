@@ -40,3 +40,7 @@ Assessment_1937.tsv records the earlier passage-level screening. The later input
 Body_review_1937.tsv records the question, design, unit, comparator, outcome, limitations, reasons, source locations and gaps. ADD (380) identifies a possible source, CONTEXT (290) a background lead, HOLD (1,176) a comparison withheld and EXCLUDE (91) an exclusion from that comparison set. A hold need not indicate a flawed study. The later classification differed from the immediately preceding decision for 1,472 records. The earlier initial decision is a different field. Only journal_reference indicates citation in the review. The archived record and input checks covered all 1,937 text digests and structured assessment files. The version field describes article retrieval.
 
 [Review methods and author statement](../../README.md#review-methods-and-author-statement)
+
+### Language of the historical records
+
+Some original notes and code comments are in Chinese. The labels 同题 and 可能同队列 flag shared titles and possible cohort overlap, respectively. The English route, code and reason fields in Selection.tsv identify the classifications. Stage_codes.tsv records changes by PMID and rank. In the Chinese link notes, 版本 denotes a publication version, 来信 denotes correspondence and 预印本 denotes a preprint. Letter suffixes identify linked groups, not evidence grades. The original scripts are preserved to allow checks of the recorded file hashes.
