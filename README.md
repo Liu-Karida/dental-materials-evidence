@@ -46,7 +46,11 @@ Run `python -B verify_all.py` from the extracted archive with Python 3.12 or lat
 
 ### Section 2.1
 
-OpenAI ChatGPT and Codex (including GPT-6) assisted with preliminary record screening, bibliographic linkage, identification of contextual sources (S2), supplementary search construction and screening checks (S3, S7), exclusion-analysis scripts, and Python/TikZ plotting code. The author independently screened the primary full-text corpus, verified titles, abstracts, and selected full texts from supplementary searches, and retained sole responsibility for all study selection, risk-of-bias ratings, clinical sensitivity analyses, and scientific interpretations. Incomplete model and prompt logs limit full computational reproducibility of the AI-assisted screening steps (S1).
+OpenAI ChatGPT and Codex (including GPT-6) assisted with preliminary record screening, bibliographic linkage, identification of contextual sources (S2), supplementary search construction and screening checks (S3, S7), exclusion-analysis scripts, and Python/TikZ plotting code. The author independently screened the primary full-text corpus, verified titles, abstracts, and selected full texts from supplementary searches, and retained sole responsibility for all study selection, clinical sensitivity analyses, and scientific interpretations. Incomplete model and prompt logs limit full computational reproducibility of the AI-assisted screening steps (S1).
+
+### Clinical risk-of-bias assessment (Section 2.2)
+
+One author initially assessed the risk of bias for 12 clinical outcomes across 10 reports. The other two authors reviewed each judgment, and all three authors confirmed the final ratings. See [S3](S3_Appraisal/README.md) for the rationale for each judgment.
 
 ### Limitations as reported in Section 5
 
@@ -58,4 +62,4 @@ The author used OpenAI ChatGPT and Codex (including GPT-6) for translation and l
 
 Research and figure assistance is described in Section 2.1. Codex also helped check calculations and prepare tables. All microscopy images came from cited reports.
 
-The author reviewed and edited the manuscript and made all scientific judgments. All authors take full responsibility for its content.
+The author reviewed and edited the manuscript. All authors take full responsibility for its content, including all scientific judgments.

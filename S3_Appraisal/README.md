@@ -1,6 +1,6 @@
 # S3. Evidence appraisal
 
-The author made 12 outcome-level risk-of-bias judgments across 10 reports. S3 records the reasons for each judgment. No second assessor independently checked them.
+One author initially assessed the risk of bias for 12 clinical outcomes across 10 reports. The other two authors reviewed each judgment, and all three authors confirmed the final ratings. S3 records the reasons for each judgment.
 
 [Outcome_matrix.tsv](Outcome_matrix.tsv) summarizes the judgments. [Signaling.tsv](Signaling.tsv) records the reasons for each domain.
 
@@ -48,7 +48,7 @@ The reconstruction pool and the comparison map also serve different purposes. Th
 
 The final five comparisons concern paired restorative products [74], a lotion added to a common toothpaste [4], periodontal care without nanoparticles [109], curcumin added to a carrier [6] and bone contact for surfaces differing in chemistry and geometry [9]. The carrier comparison tests the addition of cargo. It lacks a free-drug arm at the same dose. None of these five comparisons isolates a single nanoscale feature. All five still raised some concerns. Loss of the silver and coating examples under stricter rules means this restricted set cannot estimate those clinical differences. It does not show absence of benefit.
 
-The script treats each unlinked report as a separate group. Unknown overlap could alter these counts. No second reviewer assessed the studies. The checks cannot detect a mistaken judgment consistently copied across files, estimate agreement between reviewers or recover missing studies.
+The script treats each unlinked report as a separate group. Unknown overlap could alter these counts. These automated checks cannot detect a mistaken judgment consistently copied across files, estimate agreement between reviewers or recover missing studies.
 
 ### Reproduce the checks
 
